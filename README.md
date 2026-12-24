@@ -284,7 +284,7 @@
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=ubaith444&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=FFFFFF&title_color=2563EB&icon_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif GitHub Stats Extended" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api?username=ubaith444&show_icons=true&rank_icon=github&bg_color=FFFFFF&title_color=2563EB&icon_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif GitHub Stats Extended" width="100%" />
       </td>
       <td width="50%" align="center">
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubaith444&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif Language Distribution" width="100%" />
@@ -300,7 +300,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ubaith444&bg_color=FFFFFF&color=252B36&line=2563EB&point=1E40AF&area=true&area_color=DBEAFE&hide_border=false&border_color=E2E8F0&custom_title=AI-Dev%20Neural%20Commit%20Stream" alt="Ubaith Sherif AI-Dev Contribution Activity Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/2563EB/ubaith444" alt="Ubaith Sherif AI-Dev Contribution Activity Graph" width="100%" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,50:2563EB,100:FFFFFF&height=2&section=header" alt="Section Divider" width="100%" />
