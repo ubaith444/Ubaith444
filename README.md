@@ -281,14 +281,20 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ubaith444&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubaith444&layout=compact&bg_color=FFFFFF&title_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif Top Languages" height="170" />
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://github-readme-stats.vercel.app/api?username=ubaith444&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=FFFFFF&title_color=2563EB&icon_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif GitHub Stats Extended" width="100%" />
+      </td>
+      <td width="50%" align="center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubaith444&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=2563EB&text_color=252B36&border_color=E2E8F0&hide_border=false" alt="Ubaith Sherif Language Distribution" width="100%" />
+      </td>
+    </tr>
+  </table>
 </div>
 
-<br />
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ubaith444&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=2563EB&fire=2563EB&currStreakNum=252B36&sideNums=252B36&currStreakLabel=2563EB&sideLabels=252B36&dates=64748B" alt="Ubaith Sherif GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=ubaith444&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=2563EB&fire=2563EB&currStreakNum=252B36&sideNums=252B36&currStreakLabel=2563EB&sideLabels=252B36&dates=64748B" alt="Ubaith Sherif GitHub Contribution Streak" width="68%" />
 </div>
 
 <br />
